@@ -8,4 +8,3 @@
 
 ### `Архитектурный разбор OrderController`
 - **См файл перечисления ошибок и предложенией.** `lib/controllers/order_controller.dart`
-- 
